@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output (We will force-add this later)
+# dist/ 
+
+# OS files
+.DS_Store
+
+# Sensitive Research Data (Crucial for Sociologists)
+*.csv
+*.dta
+*.rds
+.Rhistory
+.RData
+data/
